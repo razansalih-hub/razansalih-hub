@@ -2,7 +2,7 @@
 
 ### 🎓 About Me
 - 🎂 18 years old, fresh high school graduate
-- ⚡ Starting my Bachelor's in **Electrical Engineering** in a couple of months
+- ⚡ Starting my Bachelor's in **Mechatronics Engineering** in a couple of months
 - 🤖 Passionate about **Electronics**, **Robotics**, and **Machine Learning**
 - 🦿 My long-term goal: **Build and fully program a quadruped robot**
 
